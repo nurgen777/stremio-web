@@ -12,6 +12,7 @@
         "test": "jest",
         "lint": "eslint src",
         "scan-translations": "pnpx jest ./tests/i18nScan.test.js"
+        
     },
     "dependencies": {
         "@babel/runtime": "7.26.0",
